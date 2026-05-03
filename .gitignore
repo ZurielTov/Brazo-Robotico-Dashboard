@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual env
+dashboard/
+venv/
+env/
+
+# ROS
+build/
+install/
+log/
+
+# OS
+.DS_Store
+
+# Editor
+.vscode/
+
+# dotenv
+.env
