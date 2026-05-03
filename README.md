@@ -15,19 +15,8 @@ At this stage, the ABB robot and RealSense camera are not physically connected t
 - Camera status.
 - System alerts.
 - Emergency stop button.
-- Modular structure prepared for future ROS2 integration.
+- Modular structure prepared fwith ROS2 integration.
 
-## Future ROS2 Integration
-
-The simulated modules can later be replaced by real ROS2 subscribers.
-
-Possible future ROS2 topics:
-
-- `/camera/color/image_raw`
-- `/camera/depth/image_rect_raw`
-- `/joint_states`
-- `/tool_pose`
-- `/abb_robot/state`
 
 ## Run the project
 
